@@ -2,6 +2,8 @@
 
 从产品设计师走向 AI 产品经理。我正在探索，怎样让 AI 工具更好地服务日常创作。
 
+📂 **[打开灵感档案室 ↗](https://zhangxianqian0-crypto.github.io/zhangxianqian0-crypto/)** · 浏览我的作品、设计概念和文章
+
 ## ⭐ 精选项目
 
 ### 1、 [FRAME · 商品图工作台](https://frame-product-studio.vercel.app/)

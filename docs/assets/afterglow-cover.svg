@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 435" role="img" aria-labelledby="title desc">
+<title id="title">Afterglow 录像带封套</title><desc id="desc">柔和的雾粉色封套上，落日的圆弧延伸成咖啡杯的杯口与杯身，底部印有 Afterglow 与编号 03。</desc>
+<defs><pattern id="grain" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".4" fill="#895460" opacity=".12"/></pattern></defs>
+<rect width="230" height="435" fill="#ead2ce"/><rect x="7" y="7" width="216" height="421" fill="none" stroke="#895460" stroke-width=".8"/>
+<g fill="#895460" font-family="Arial,sans-serif"><text x="16" y="26" font-size="7" font-weight="700" letter-spacing="1.3">XIANQIAN / CONCEPT SERIES</text><text x="214" y="26" font-size="8" text-anchor="end">03</text></g>
+<path d="M16 38H214M16 41H158" stroke="#895460" stroke-width=".7"/>
+<path d="M115 57a112 112 0 0 1 0 224Z" fill="#c98782"/><path d="M115 57a112 112 0 0 0 0 224" fill="#dca59a"/>
+<g stroke="#895460" fill="none" stroke-width="1.4"><path d="M51 180a64 64 0 0 1 128 0Z" fill="#f7ebdf"/><path d="M55 190h120l-11 74q-2 21-24 21H90q-22 0-24-21Z" stroke-width="2.4"/>
+<ellipse cx="115" cy="190" rx="60" ry="14" fill="#ead2ce" stroke-width="2.2"/><path d="M176 206c47-13 48 56 1 43M55 299h138M76 307h75" stroke-width="2"/>
+<path d="M87 153c-15-19 12-25-1-43m32 41c-17-20 14-28 0-47m29 47c-12-16 10-22-1-36" stroke-width="1.4"/>
+<path d="M25 270v-73m-9 73v-43m191 55v-38m9 38v-69"/></g>
+<path d="M105 171q10-11 21 0" fill="none" stroke="#f7ebdf" stroke-width="1.5"/>
+<g fill="#895460"><text x="15" y="373" font-family="Georgia,serif" font-size="47" letter-spacing="-2.4">afterglow</text><path d="M17 385H213" stroke="#895460" stroke-width=".8"/><text x="17" y="410" font-family="monospace" font-size="17" letter-spacing="2">03</text><text x="74" y="408" font-family="monospace" font-size="6.5" letter-spacing=".8">COFFEE &amp; COMPANY.</text><text x="214" y="420" text-anchor="end" font-family="monospace" font-size="8">2025</text></g>
+<rect width="230" height="435" fill="url(#grain)"/>
+</svg>

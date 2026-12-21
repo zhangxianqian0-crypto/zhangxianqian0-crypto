@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="张先千的灵感档案室——从产品设计师走向 AI 产品经理，记录 AI 工具、设计与日常创作。" />
+    <meta name="theme-color" content="#fbf6f2" />
+    <title>张先千 · 灵感档案室</title>
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">跳转到主要内容</a>
+
+    <header class="site-header" id="site-header">
+      <a class="identity view-link" href="#works" data-view="works" aria-label="张先千，回到作品档案馆">
+        <strong>张先千 <span>/ XIANQIAN</span></strong>
+        <span>产品设计师 → AI 产品经理进阶中</span>
+      </a>
+      <div class="header-right">
+        <p class="chapter-indicator"><span id="chapter-label">作品 / WORKS</span><b id="chapter-number">01 / 04</b></p>
+        <button class="theme-toggle quiet-button" type="button" aria-label="切换到深色模式" aria-pressed="false" title="切换纸张颜色">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><circle cx="12" cy="12" r="3.5" /><path d="M12 3v2m0 14v2M3 12h2m14 0h2M5.6 5.6 7 7m10 10 1.4 1.4M5.6 18.4 7 17M17 7l1.4-1.4" /></svg>
+          <span class="theme-text">深色</span>
+        </button>
+        <button class="menu-toggle quiet-button" type="button" aria-expanded="false" aria-controls="mobile-nav"><span>菜单</span><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" aria-hidden="true"><path d="M3 6h14M3 13h14" /></svg></button>
+      </div>
+    </header>
+
+    <nav class="side-nav" aria-label="档案分区">
+      <span class="side-nav-label">INDEX / 索引</span>
+      <a class="side-link active" href="#works" data-view="works" aria-current="page"><i></i><span>作品</span><small>01</small></a>
+      <a class="side-link" href="#directory" data-view="directory"><i></i><span>目录</span><small>02</small></a>
+      <a class="side-link" href="#about" data-view="about"><i></i><span>关于</span><small>03</small></a>
+      <a class="side-link" href="#contact" data-view="contact"><i></i><span>联系</span><small>04</small></a>
+      <span class="side-archive-mark" aria-hidden="true">ZXQ®<br />VOL. 01—04</span>
+    </nav>
+
+    <nav class="mobile-nav" id="mobile-nav" aria-label="移动端档案导航" hidden>
+      <span class="mono-label">SELECT A SECTION / 选择分区</span>
+      <a href="#works" data-view="works"><span>01</span>作品 <b>↗</b></a>
+      <a href="#directory" data-view="directory"><span>02</span>目录 <b>↗</b></a>
+      <a href="#about" data-view="about"><span>03</span>关于 <b>↗</b></a>
+      <a href="#contact" data-view="contact"><span>04</span>联系 <b>↗</b></a>
+    </nav>
+
+    <main id="main-content" tabindex="-1">
+      <section class="archive-view works-view" id="works" data-page="works" aria-label="作品录像带架">
+        <div class="vhs-stage" id="vhs-stage" tabindex="0" role="group" aria-label="立体作品录像带架。左右方向键换片，回车打开；也可横拖、点击盒脊或刻度。">
+          <div class="vhs-backdrop" aria-hidden="true"></div>
+          <div class="vhs-world" id="vhs-world"></div>
+          <div class="nav-paper-mask" aria-hidden="true"></div>
+        </div>
+
+        <div class="project-caption" id="project-caption">
+          <div class="title-navigation">
+            <button class="arrow-button" id="previous-project" type="button" aria-label="上一份作品"><svg viewBox="0 0 32 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M29 12H3m9-9-9 9 9 9" /></svg></button>
+            <h1 id="project-title">FRAME</h1>
+            <button class="arrow-button" id="next-project" type="button" aria-label="下一份作品"><svg viewBox="0 0 32 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M3 12h26m-9-9 9 9-9 9" /></svg></button>
+          </div>
+          <p class="project-summary" id="project-summary">从一张商品照，开始一次自在的创作。</p>
+          <button class="open-project text-action" id="open-project" type="button">打开项目 <span aria-hidden="true">↗</span></button>
+        </div>
+
+        <div class="ruler-selection">
+          <span class="ruler-caption">ARCHIVE INDEX</span>
+          <div class="project-ruler" id="project-ruler" role="group" aria-label="选择项目刻度">
+            <span class="ruler-line" aria-hidden="true"></span>
+            <button class="ruler-tick active" style="--tick: 0" type="button" data-project="frame" data-index="0" aria-label="01 FRAME" aria-pressed="true"><i></i><span>01</span></button>
+            <button class="ruler-tick" style="--tick: 1" type="button" data-project="mori" data-index="1" aria-label="02 Mori" aria-pressed="false"><i></i><span>02</span></button>
+            <button class="ruler-tick" style="--tick: 2" type="button" data-project="afterglow" data-index="2" aria-label="03 Afterglow" aria-pressed="false"><i></i><span>03</span></button>
+            <button class="ruler-tick" style="--tick: 3" type="button" data-project="orbit" data-index="3" aria-label="04 Orbit" aria-pressed="false"><i></i><span>04</span></button>
+          </div>
+        </div>
+
+        <footer class="archive-status">
+          <span>作品 / <b id="current-index">01</b><span class="status-divider">·</span>04</span>
+          <span class="project-meta" id="project-meta">AI 应用 / 前端</span>
+          <span class="interaction-hint">拖动浏览 · 回车打开</span>
+          <span class="mobile-hint">横滑换片 · 点封面打开</span>
+        </footer>
+        <p class="sr-only" id="project-announcement" role="status" aria-live="polite">当前作品：01 FRAME，AI 应用与前端，2026。</p>
+      </section>
+
+      <section class="archive-view paper-view directory-view" id="directory" data-page="directory" aria-labelledby="directory-title" hidden>
+        <div class="page-heading reveal-block">
+          <p class="section-kicker">02 / THE CATALOGUE</p>
+          <h1 id="directory-title">一些实践，<br />也有一些灵感<span>。</span></h1>
+          <p>从 AI 工作台到设计概念。<br />点选一行，打开对应的档案。</p>
+        </div>
+        <div class="directory-content">
+          <div class="directory-toolbar">
+            <span class="mono-label">FILTER / 分类</span>
+            <div class="project-filters" role="group" aria-label="按项目类型筛选">
+              <button class="filter-button active" type="button" data-filter="all" aria-pressed="true">全部 <sup>04</sup></button>
+              <button class="filter-button" type="button" data-filter="product" aria-pressed="false">产品设计</button>
+              <button class="filter-button" type="button" data-filter="web" aria-pressed="false">AI / 网页</button>
+              <button class="filter-button" type="button" data-filter="brand" aria-pressed="false">品牌视觉</button>
+            </div>
+            <p class="filter-status sr-only" role="status" aria-live="polite">共 4 个项目</p>
+          </div>
+          <div class="directory-list">
+            <article class="directory-row" data-category="web">
+              <button type="button" class="directory-open" data-project="frame" aria-label="取出 01 FRAME 录像带">
+                <span class="directory-number">01</span><span class="directory-name"><strong>FRAME</strong><small>从一张商品照，开始一次自在的创作。</small></span><span class="directory-category">AI 应用 / 前端</span><span class="directory-year">2026</span><span class="directory-arrow" aria-hidden="true">↗</span>
+              </button>
+            </article>
+            <article class="directory-row" data-category="web">
+              <button type="button" class="directory-open" data-project="mori" aria-label="取出 02 Mori 录像带">
+                <span class="directory-number">02</span><span class="directory-name"><strong>Mori</strong><small>在独立家居商店里，先看一件家具如何融入房间。</small></span><span class="directory-category">概念 / 网页</span><span class="directory-year">2025</span><span class="directory-arrow" aria-hidden="true">↗</span>
+              </button>
+            </article>
+            <article class="directory-row" data-category="brand">
+              <button type="button" class="directory-open" data-project="afterglow" aria-label="取出 03 Afterglow 录像带">
+                <span class="directory-number">03</span><span class="directory-name"><strong>Afterglow</strong><small>把日落的余晖留在咖啡杯上。</small></span><span class="directory-category">概念 / 品牌</span><span class="directory-year">2025</span><span class="directory-arrow" aria-hidden="true">↗</span>
+              </button>
+            </article>
+            <article class="directory-row" data-category="product">
+              <button type="button" class="directory-open" data-project="orbit" aria-label="取出 04 Orbit 录像带">
+                <span class="directory-number">04</span><span class="directory-name"><strong>Orbit</strong><small>把团队的数据和讨论放在同一处。</small></span><span class="directory-category">概念 / 产品</span><span class="directory-year">2024</span><span class="directory-arrow" aria-hidden="true">↗</span>
+              </button>
+            </article>
+          </div>
+          <p class="directory-note"><span>↑</span> 取出一盒，看看里面装着什么。</p>
+        </div>
+        <footer class="paper-footer"><span>XIANQIAN / DESIGN ARCHIVE</span><span>04 OBJECTS · 04 STORIES</span></footer>
+      </section>
+
+      <section class="archive-view paper-view about-view" id="about" data-page="about" aria-labelledby="about-title" hidden>
+        <div class="page-heading about-heading">
+          <p class="section-kicker">03 / ABOUT THE AUTHOR</p>
+          <h1 id="about-title">夹在档案里的<br />一张个人资料<span>。</span></h1>
+        </div>
+        <div class="about-grid">
+          <aside class="about-left">
+            <figure class="portrait-file">
+              <span class="photo-clip" aria-hidden="true"></span>
+              <div class="portrait-paper"><img src="./assets/profile.png" alt="张先千的 GitHub 头像" width="460" height="460" loading="lazy" /><span class="portrait-label">ZXQ / GITHUB</span></div>
+              <figcaption><strong>张先千</strong><span>产品设计师 → AI 产品经理进阶中</span></figcaption>
+            </figure>
+            <button class="text-action about-back" id="about-back" type="button"><span aria-hidden="true">←</span> 看我的作品</button>
+          </aside>
+          <div class="about-content">
+            <p class="about-lead">正在从产品设计师，<br />走向 AI 产品经理。<br />继续学习，也继续创造。</p>
+            <p class="about-body">我正在探索，怎样让 AI 工具更好地服务日常创作。FRAME 就是一次这样的实践：从一张商品照开始，让画幅、场景、生成过程和图片管理变得更简单。</p>
+            <div class="skill-groups">
+              <div><span>01</span><h2>产品</h2><p>产品设计 / 日常创作<br />从真实使用中，寻找更好的体验</p></div>
+              <div><span>02</span><h2>AI 应用</h2><p>Dify Chatflow / AI 产品经理进阶<br />让生成式 AI 走进具体的工作流程</p></div>
+              <div><span>03</span><h2>实践</h2><p>TypeScript / GitHub<br />浏览器图片处理 / 本地创作记录</p></div>
+            </div>
+            <section class="experience" aria-labelledby="writing-title">
+              <div class="experience-heading"><h2 id="writing-title">也写一些 AI 实践笔记</h2><span>WRITING / AI &amp; PRODUCT</span></div>
+              <div class="journal-links">
+                <a class="journal-link" href="https://mp.weixin.qq.com/s/bLrRr11ExFB5QU1bvcmjHA" target="_blank" rel="noopener noreferrer"><span>01</span><strong>AI 评测不是打一个分，而是一条闭环：难的是知道下一轮该改哪里</strong><i aria-hidden="true">↗</i></a>
+                <a class="journal-link" href="https://mp.weixin.qq.com/s/hLU-OjT9LWyDw41yAj8z6Q" target="_blank" rel="noopener noreferrer"><span>02</span><strong>养花 AI 复盘：Agent 该怎么克制</strong><i aria-hidden="true">↗</i></a>
+                <a class="journal-link" href="https://mp.weixin.qq.com/s/lmxcaNegpSPSHYLCnUaH_w" target="_blank" rel="noopener noreferrer"><span>03</span><strong>老板说两周上线一个知识库，我差点当场笑出声。</strong><i aria-hidden="true">↗</i></a>
+                <a class="journal-link" href="https://mp.weixin.qq.com/s/iClFA6R6mg3nRchxSX5E4w" target="_blank" rel="noopener noreferrer"><span>04</span><strong>国产大模型这么多，到底该用哪个？我替你测了一遍</strong><i aria-hidden="true">↗</i></a>
+              </div>
+            </section>
+          </div>
+        </div>
+        <footer class="paper-footer"><span>GOOD DESIGN STARTS WITH A QUESTION.</span><span>张先千 / © <span id="current-year">2026</span></span></footer>
+      </section>
+
+      <section class="archive-view paper-view contact-view" id="contact" data-page="contact" aria-labelledby="contact-title" hidden>
+        <div class="contact-inner">
+          <p class="section-kicker">04 / A NOTE FROM YOU</p>
+          <h1 id="contact-title">很高兴，<br />在这里遇见你<span>。</span></h1>
+          <p class="contact-description">如果你想聊聊 AI、产品设计，<br />或日常生活中的一个小想法，欢迎来 GitHub 找我。</p>
+          <a class="contact-email contact-profile" href="https://github.com/zhangxianqian0-crypto" target="_blank" rel="noopener noreferrer">@zhangxianqian0-crypto</a>
+          <div class="contact-actions">
+            <a class="primary-action" href="https://github.com/zhangxianqian0-crypto" target="_blank" rel="noopener noreferrer">访问 GitHub <span aria-hidden="true">↗</span></a>
+            <button class="copy-email text-action" type="button" data-copy="https://github.com/zhangxianqian0-crypto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><rect x="8" y="8" width="11" height="12" /><path d="M16 8V4H4v12h4" /></svg><span>复制链接</span></button>
+          </div>
+          <p class="copy-result" id="copy-result" role="status" aria-live="polite"></p>
+          <div class="contact-note"><span>从产品设计走向 AI 产品经理</span><span>关注 AI 工具与日常创作</span></div>
+        </div>
+        <footer class="paper-footer"><span>认真设计，自在生活。</span><a class="view-link" href="#works" data-view="works">回到档案馆 ↑</a></footer>
+      </section>
+    </main>
+
+    <dialog class="project-dialog" id="project-dialog" aria-labelledby="dialog-title">
+      <header class="detail-header"><span class="detail-archive-label">XIANQIAN / <b id="dialog-number">ARCHIVE 01</b></span><button class="dialog-close quiet-button" type="button"><span aria-hidden="true">←</span> 返回作品 <kbd>ESC</kbd></button></header>
+      <div class="detail-main">
+        <div class="detail-copy">
+          <p class="section-kicker" id="dialog-category"></p>
+          <h1 id="dialog-title"></h1>
+          <p class="dialog-description" id="dialog-description"></p>
+          <div class="detail-metadata"><span>项目年份</span><strong id="dialog-year"></strong></div>
+          <div class="dialog-details">
+            <section><h2>一句问题</h2><p id="dialog-background"></p></section>
+            <section><h2>我的工作</h2><p id="dialog-role"></p></section>
+            <section><h2>关键取舍</h2><p id="dialog-solution"></p></section>
+          </div>
+        </div>
+        <div class="detail-cover-wrap"><div class="detail-cover" id="dialog-cover"></div><p>DESIGN ARCHIVE / <span id="cover-number">01</span></p></div>
+      </div>
+      <figure class="concept-section">
+        <div class="concept-heading"><h2>把想法，放进具体画面。</h2><span>A CLOSER LOOK</span></div>
+        <img id="dialog-concept" src="./assets/frame-concept.png" alt="" width="1000" height="694" loading="lazy" />
+        <figcaption><span id="concept-caption"></span><span id="concept-type">CONCEPT STUDY / 概念示意</span></figcaption>
+      </figure>
+      <div class="project-links"><a class="text-action" id="project-site" href="https://frame-product-studio.vercel.app/" target="_blank" rel="noopener noreferrer">体验公开预览 <span aria-hidden="true">↗</span></a><a class="text-action" id="project-repository" href="https://github.com/zhangxianqian0-crypto/frame-product-studio" target="_blank" rel="noopener noreferrer">查看项目源码 <span aria-hidden="true">↗</span></a></div>
+      <footer class="detail-footer"><button class="text-action dialog-return" type="button"><span aria-hidden="true">←</span> 收回这盒</button><button class="next-project text-action" id="dialog-next" type="button"><span>下一盒 / <b id="next-project-name"></b></span><span aria-hidden="true">↗</span></button></footer>
+    </dialog>
+
+    <div class="toast sr-only" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>

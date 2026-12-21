@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 435" role="img" aria-labelledby="title desc">
+<title id="title">Orbit 录像带封套</title><desc id="desc">墨绿夜空中，多条倾斜的椭圆轨道相交，淡绿星点点缀其间，封套下方印有 Orbit 与编号 04。</desc>
+<defs><pattern id="grain" width="5" height="5" patternUnits="userSpaceOnUse"><circle cx="2" cy="1" r=".4" fill="#d1dda4" opacity=".17"/></pattern></defs>
+<rect width="230" height="435" fill="#243c33"/><rect x="7" y="7" width="216" height="421" fill="none" stroke="#d0dda8" stroke-width=".8"/>
+<g fill="#d0dda8" font-family="Arial, sans-serif"><text x="16" y="26" font-size="7" font-weight="700" letter-spacing="1.4">XIANQIAN / CONCEPT SERIES</text><text x="214" y="26" font-size="8" text-anchor="end">04</text></g>
+<path d="M16 38H214M16 41H158" stroke="#d0dda8" stroke-width=".7"/>
+<g fill="none" stroke="#d0dda8" stroke-width="1.5"><ellipse cx="115" cy="187" rx="96" ry="37" transform="rotate(-28 115 187)"/><ellipse cx="115" cy="187" rx="97" ry="37" transform="rotate(37 115 187)"/><ellipse cx="115" cy="187" rx="80" ry="64" transform="rotate(81 115 187)"/><ellipse cx="115" cy="187" rx="63" ry="21" transform="rotate(-28 115 187)" stroke-dasharray="2 5"/></g>
+<circle cx="115" cy="187" r="36" fill="#d0dda8"/><circle cx="115" cy="187" r="26" fill="#243c33"/><circle cx="127" cy="179" r="11" fill="#d0dda8"/>
+<g fill="#d0dda8"><circle cx="188" cy="104" r="7"/><circle cx="48" cy="241" r="6"/><circle cx="151" cy="277" r="4"/><circle cx="89" cy="90" r="3"/><circle cx="49" cy="130" r="2"/><circle cx="190" cy="232" r="2"/><circle cx="32" cy="74" r="1.3"/><circle cx="203" cy="296" r="1.5"/></g>
+<g stroke="#d0dda8" stroke-width=".9"><path d="M43 85v14M36 92h14M183 265v14M176 272h14M189 158v10M184 163h10"/></g>
+<path d="M16 309h198m-198 8h198" stroke="#d0dda8" stroke-width=".65"/>
+<g fill="#d0dda8"><text x="13" y="391" font-family="Arial, sans-serif" font-size="59" font-weight="700" letter-spacing="-3">Orbit</text><text x="18" y="413" font-family="monospace" font-size="7" letter-spacing="1.1">IN THE SAME ORBIT.</text><text x="214" y="412" text-anchor="end" font-family="monospace" font-size="9">2024</text></g>
+<rect width="230" height="435" fill="url(#grain)"/>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="张先千的灵感档案室标志">
+  <rect width="64" height="64" rx="8" fill="#986576"/>
+  <rect x="15" y="9" width="34" height="46" fill="#fbf6f2"/>
+  <path d="M15 9h5v46h-5Z" fill="#ddc5cf"/>
+  <path d="M18 9v46M15 17h5m-5 30h5" fill="none" stroke="#986576" stroke-width="1"/>
+  <path d="M24 27V22h6m10 0h6v5M24 37v5h6m10 0h6v-5" fill="none" stroke="#986576" stroke-width="2"/>
+  <circle cx="35" cy="32" r="3" fill="#986576"/>
+</svg>

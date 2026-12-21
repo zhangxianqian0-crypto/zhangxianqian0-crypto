@@ -4,11 +4,10 @@
 
 ## ⭐ 精选项目
 
-### [FRAME · 商品图工作台](https://frame-product-studio.vercel.app/)
+### 1、 [FRAME · 商品图工作台](https://frame-product-studio.vercel.app/)
 
 从一张商品照开始，在浏览器里压缩图片、选择画幅和拍摄场景,自动为你生成适配的商品图。
 
-[体验预览版](https://frame-product-studio.vercel.app/) · [查看项目源码](https://github.com/zhangxianqian0-crypto/frame-product-studio)
 
 ## ✍️ 写作
 

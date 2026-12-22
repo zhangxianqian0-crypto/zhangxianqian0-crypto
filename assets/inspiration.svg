@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="220" viewBox="0 0 780 220" role="img" aria-labelledby="label">
+  <title id="label">打开张先千的灵感档案室 · 作品、设计概念和文章</title>
+  <style>
+    .tape { animation: browse 8s ease-in-out infinite }
+    @keyframes browse { 0%,30%,100% {transform:translateY(0)} 10%,19% {transform:translateY(-18px)} }
+    @media (prefers-reduced-motion:reduce) { .tape {animation:none} }
+  </style>
+  <defs>
+    <linearGradient id="paper" x2="1" y2=".3"><stop stop-color="#fbf6f2"/><stop offset="1" stop-color="#f6ece8"/></linearGradient>
+    <linearGradient id="fold"><stop stop-color="#331926" stop-opacity=".22"/><stop offset=".17" stop-color="white" stop-opacity=".08"/><stop offset=".85" stop-color="#331926" stop-opacity=".04"/><stop offset="1" stop-color="#331926" stop-opacity=".28"/></linearGradient>
+    <linearGradient id="sleeve"><stop stop-color="#321726" stop-opacity=".16"/><stop offset=".08" stop-color="white" stop-opacity=".14"/><stop offset=".65" stop-color="white" stop-opacity="0"/><stop offset="1" stop-color="#533140" stop-opacity=".07"/></linearGradient>
+    <radialGradient id="shade"><stop stop-color="#54323d" stop-opacity=".26"/><stop offset="1" stop-color="#54323d" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect x=".65" y=".65" width="778.7" height="218.7" rx="13" fill="url(#paper)" stroke="#e4d2d0" stroke-width="1.3"/>
+  <g fill="#925e70">
+    <path d="M42 42h21m-10.5-10.5v21m-7.5-18 15 15m-15 0 15-15" stroke="#a16c7c" stroke-width="1.7"/>
+    <text x="76" y="47" font-family="Menlo,Consolas,monospace" font-size="14" letter-spacing="1.85">XIANQIAN / ARCHIVE</text>
+    <text x="39" y="125" font-family="'Songti SC',STSong,'Noto Serif CJK SC','SimSun',serif" font-size="52" font-weight="600" letter-spacing="2">灵感档案室</text>
+    <text x="43" y="175" font-family="'PingFang SC','Microsoft Yahei',sans-serif" font-size="22" letter-spacing=".8" fill="#665357">作品 · 设计概念 · 文章</text>
+    <g fill="none" stroke="#986576" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="724" cy="110" r="26" stroke-width="1.3"/>
+      <path d="M714 120l20-20m-19 0h19v19" stroke-width="2.4"/>
+    </g>
+  </g>
+  <g transform="translate(349 48)">
+    <ellipse cx="42" cy="144" rx="54" ry="7" fill="url(#shade)"/>
+    <g class="tape" style="animation-delay:-8s">
+      <g transform="skewY(12)" fill="#fbf0eb" text-anchor="middle" font-family="Arial,sans-serif">
+        <rect width="14" height="144" fill="#986576"/>
+        <rect width="14" height="144" fill="url(#fold)"/>
+        <path d="M0 16H14M0 125H14" stroke="#fbf0eb" stroke-width=".6" opacity=".65"/>
+        <text x="7" y="11" font-size="7">01</text>
+        <text transform="translate(10 71) rotate(-90)" font-size="9" font-weight="600" letter-spacing=".8">FRAME</text>
+        <path d="M4 132h6v6H4zM6 132v6" fill="none" stroke="#fbf0eb" stroke-width=".85"/>
+      </g>
+      <g transform="translate(14 3) skewY(-8)">
+        <g transform="scale(.289 .331)">
+          <defs><pattern id="frame-paper" width="5" height="5" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".35" fill="#986576" opacity=".13"/></pattern></defs>
+<rect width="230" height="435" fill="#f6ebe4"/><rect x="7" y="7" width="216" height="421" fill="none" stroke="#986576" stroke-width=".8"/>
+<g fill="#986576" font-family="Arial,sans-serif"><text x="16" y="26" font-size="7" font-weight="700" letter-spacing="1.3">XIANQIAN / PRODUCT STUDIO</text><text x="214" y="26" font-size="8" text-anchor="end">01</text></g>
+<path d="M16 38H214M16 41H158" stroke="#986576" stroke-width=".7"/>
+<rect x="32" y="73" width="154" height="223" fill="#d1baae" transform="rotate(8 109 184)"/>
+<rect x="24" y="74" width="178" height="236" fill="#e5ede2" stroke="#986576" stroke-width=".6" transform="rotate(-5 113 192)"/>
+<rect x="33" y="67" width="168" height="231" fill="#fffaf1" stroke="#986576" stroke-width=".65"/>
+<path d="M49 90V80h12m108 0h12v10M49 270v10h12m108 0h12v-10" fill="none" stroke="#986576" stroke-width="1.4"/>
+<text x="117" y="93" text-anchor="middle" font-family="monospace" font-size="6.5" fill="#986576" letter-spacing="2">FRAME / EVERYDAY OBJECTS</text>
+<ellipse cx="116" cy="254" rx="44" ry="8" fill="#d8c3bd"/>
+<path d="M90 133h53l5 119q-31 13-63 0Z" fill="#e8d9d1" stroke="#986576" stroke-width="1.2"/>
+<path d="M96 144h39l3 100q-22 6-44 0Z" fill="#faf3ec"/>
+<rect x="96" y="118" width="40" height="17" rx="2" fill="#b78c95"/>
+<path d="M103 104h28l4 14H99Z" fill="#986576"/><path d="M103 94h28v10h-28Z" fill="#ebd5d8" stroke="#986576"/>
+<path d="m97 197 19-15 18 12" fill="none" stroke="#b78c95" stroke-width="1.5"/><path d="M105 211h23" stroke="#b78c95" stroke-width="1"/>
+<g stroke="#a59279" fill="none" stroke-width="1.3"><path d="M162 232c-4-31 17-47 10-72m-10 72c0-19-9-33-19-39m19 39c12-7 16-23 25-30"/><path d="M167 188q12-6 14 5-9 2-14-5Zm-17-11q-12-2-11 7 10 2 11-7Z" fill="#b5bda0"/></g>
+<circle cx="64" cy="111" r="3" fill="#d1a49f"/><path d="M178 118h8m-4-4v8" stroke="#c794a2" stroke-width="1"/>
+<text x="32" y="327" font-family="monospace" font-size="6.5" fill="#986576" letter-spacing="1.6">AN EVERYDAY OBJECT, REFRAMED.</text>
+<g fill="#986576"><text x="13" y="389" font-family="Arial,sans-serif" font-size="56" font-weight="500" letter-spacing="-3">FRAME</text><text x="18" y="413" font-family="monospace" font-size="7" letter-spacing="1.4">FROM PHOTO TO FRAME.</text><text x="214" y="412" text-anchor="end" font-family="monospace" font-size="9">2026</text></g>
+<rect width="230" height="435" fill="url(#frame-paper)"/>
+        </g>
+        <rect width="66.47" height="144" fill="url(#sleeve)" stroke="#4f373e" stroke-opacity=".36" stroke-width=".75"/>
+      </g>
+    </g>
+  </g>
+  <g transform="translate(434 48)">
+    <ellipse cx="42" cy="144" rx="54" ry="7" fill="url(#shade)"/>
+    <g class="tape" style="animation-delay:-6s">
+      <g transform="skewY(12)" fill="#70584e" text-anchor="middle" font-family="Arial,sans-serif">
+        <rect width="14" height="144" fill="#ddcdbd"/>
+        <rect width="14" height="144" fill="url(#fold)"/>
+        <path d="M0 16H14M0 125H14" stroke="#70584e" stroke-width=".6" opacity=".65"/>
+        <text x="7" y="11" font-size="7">02</text>
+        <text transform="translate(10 71) rotate(-90)" font-size="9" font-weight="600" letter-spacing=".8">MORI</text>
+        <path d="M4 132h6v6H4zM6 132v6" fill="none" stroke="#70584e" stroke-width=".85"/>
+      </g>
+      <g transform="translate(14 3) skewY(-8)">
+        <g transform="scale(.289 .331)">
+          <defs><pattern id="mori-grain" width="4" height="6" patternUnits="userSpaceOnUse"><path d="M1 0v6" stroke="#68503d" stroke-width=".35" opacity=".18"/></pattern></defs>
+<rect width="230" height="435" fill="#e8dfd0"/><rect x="7" y="7" width="216" height="421" fill="none" stroke="#5d4835" stroke-width=".8"/>
+<g fill="#5d4835" font-family="Arial, sans-serif"><text x="16" y="26" font-size="7" font-weight="700" letter-spacing="1.4">XIANQIAN / CONCEPT SERIES</text><text x="214" y="26" font-size="8" text-anchor="end">02</text></g>
+<path d="M16 38H214M16 41H158" stroke="#5d4835" stroke-width=".7"/>
+<rect x="16" y="56" width="198" height="272" fill="#d4c3a8"/>
+<path d="m125 56 89 0v209l-117 63H53Z" fill="#f5eddc"/>
+<path d="m16 195 109-74v59L16 274Z" fill="#efe4d0"/>
+<path d="m129 56-11 221m28-221-11 207m-29-126 108-27M99 174l115-36" stroke="#b5a084" stroke-width="1.2"/>
+<path d="m76 290 90-57 46 20-90 66Z" fill="#9c8060" opacity=".32"/>
+<g stroke="#503d2e" stroke-linejoin="round"><path d="M65 129q3-17 19-18h41q17 1 15 18l-6 67H72Z" fill="#634a34" stroke-width="2"/><path d="M75 126q18-8 51-2l-4 55H79Z" fill="#816345" stroke-width="1.2"/>
+<path d="m72 189 60-1 13 14-79 2Z" fill="#4e392a" stroke-width="2"/>
+<path d="m68 203 11 0-8 102-8 0Zm62-1 10-1 17 100-8 3Zm-48 0 6 1 1 89-6 2Zm38-1 6 1 13 90-6 1Z" fill="#5b4330" stroke-width="1"/>
+<path d="M75 130v-55m61 53 15-57M75 79l-14 53m76-3 15-52" fill="none" stroke-width="3.5"/>
+<path d="m77 257 53-17m-45 43 51-18" fill="none" stroke-width="2.3"/></g>
+<path d="m140 108 59 68m-48-51-9 24m23-10-9 25m23-10-8 24" stroke="#e1cba5" stroke-width="1.2" opacity=".7"/>
+<g fill="#5d4835"><text x="13" y="396" font-family="Georgia, serif" font-size="74" letter-spacing="-6">mori.</text><text x="18" y="414" font-family="monospace" font-size="7" letter-spacing="1.3">FOR QUIET LIVING.</text><text x="214" y="412" text-anchor="end" font-family="monospace" font-size="9">2025</text></g>
+<rect width="230" height="435" fill="url(#mori-grain)" opacity=".3"/>
+        </g>
+        <rect width="66.47" height="144" fill="url(#sleeve)" stroke="#4f373e" stroke-opacity=".36" stroke-width=".75"/>
+      </g>
+    </g>
+  </g>
+  <g transform="translate(519 48)">
+    <ellipse cx="42" cy="144" rx="54" ry="7" fill="url(#shade)"/>
+    <g class="tape" style="animation-delay:-4s">
+      <g transform="skewY(12)" fill="#fbf0eb" text-anchor="middle" font-family="Arial,sans-serif">
+        <rect width="14" height="144" fill="#986575"/>
+        <rect width="14" height="144" fill="url(#fold)"/>
+        <path d="M0 16H14M0 125H14" stroke="#fbf0eb" stroke-width=".6" opacity=".65"/>
+        <text x="7" y="11" font-size="7">03</text>
+        <text transform="translate(10 71) rotate(-90)" font-size="9" font-weight="600" letter-spacing=".8">AFTERGLOW</text>
+        <path d="M4 132h6v6H4zM6 132v6" fill="none" stroke="#fbf0eb" stroke-width=".85"/>
+      </g>
+      <g transform="translate(14 3) skewY(-8)">
+        <g transform="scale(.289 .331)">
+          <defs><pattern id="afterglow-grain" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".4" fill="#895460" opacity=".12"/></pattern></defs>
+<rect width="230" height="435" fill="#ead2ce"/><rect x="7" y="7" width="216" height="421" fill="none" stroke="#895460" stroke-width=".8"/>
+<g fill="#895460" font-family="Arial,sans-serif"><text x="16" y="26" font-size="7" font-weight="700" letter-spacing="1.3">XIANQIAN / CONCEPT SERIES</text><text x="214" y="26" font-size="8" text-anchor="end">03</text></g>
+<path d="M16 38H214M16 41H158" stroke="#895460" stroke-width=".7"/>
+<path d="M115 57a112 112 0 0 1 0 224Z" fill="#c98782"/><path d="M115 57a112 112 0 0 0 0 224" fill="#dca59a"/>
+<g stroke="#895460" fill="none" stroke-width="1.4"><path d="M51 180a64 64 0 0 1 128 0Z" fill="#f7ebdf"/><path d="M55 190h120l-11 74q-2 21-24 21H90q-22 0-24-21Z" stroke-width="2.4"/>
+<ellipse cx="115" cy="190" rx="60" ry="14" fill="#ead2ce" stroke-width="2.2"/><path d="M176 206c47-13 48 56 1 43M55 299h138M76 307h75" stroke-width="2"/>
+<path d="M87 153c-15-19 12-25-1-43m32 41c-17-20 14-28 0-47m29 47c-12-16 10-22-1-36" stroke-width="1.4"/>
+<path d="M25 270v-73m-9 73v-43m191 55v-38m9 38v-69"/></g>
+<path d="M105 171q10-11 21 0" fill="none" stroke="#f7ebdf" stroke-width="1.5"/>
+<g fill="#895460"><text x="15" y="373" font-family="Georgia,serif" font-size="47" letter-spacing="-2.4">afterglow</text><path d="M17 385H213" stroke="#895460" stroke-width=".8"/><text x="17" y="410" font-family="monospace" font-size="17" letter-spacing="2">03</text><text x="74" y="408" font-family="monospace" font-size="6.5" letter-spacing=".8">COFFEE &amp; COMPANY.</text><text x="214" y="420" text-anchor="end" font-family="monospace" font-size="8">2025</text></g>
+<rect width="230" height="435" fill="url(#afterglow-grain)"/>
+        </g>
+        <rect width="66.47" height="144" fill="url(#sleeve)" stroke="#4f373e" stroke-opacity=".36" stroke-width=".75"/>
+      </g>
+    </g>
+  </g>
+  <g transform="translate(604 48)">
+    <ellipse cx="42" cy="144" rx="54" ry="7" fill="url(#shade)"/>
+    <g class="tape" style="animation-delay:-2s">
+      <g transform="skewY(12)" fill="#fbf0eb" text-anchor="middle" font-family="Arial,sans-serif">
+        <rect width="14" height="144" fill="#73647a"/>
+        <rect width="14" height="144" fill="url(#fold)"/>
+        <path d="M0 16H14M0 125H14" stroke="#fbf0eb" stroke-width=".6" opacity=".65"/>
+        <text x="7" y="11" font-size="7">04</text>
+        <text transform="translate(10 71) rotate(-90)" font-size="9" font-weight="600" letter-spacing=".8">ORBIT</text>
+        <path d="M4 132h6v6H4zM6 132v6" fill="none" stroke="#fbf0eb" stroke-width=".85"/>
+      </g>
+      <g transform="translate(14 3) skewY(-8)">
+        <g transform="scale(.289 .331)">
+          <defs><pattern id="orbit-grain" width="5" height="5" patternUnits="userSpaceOnUse"><circle cx="2" cy="1" r=".4" fill="#d1dda4" opacity=".17"/></pattern></defs>
+<rect width="230" height="435" fill="#243c33"/><rect x="7" y="7" width="216" height="421" fill="none" stroke="#d0dda8" stroke-width=".8"/>
+<g fill="#d0dda8" font-family="Arial, sans-serif"><text x="16" y="26" font-size="7" font-weight="700" letter-spacing="1.4">XIANQIAN / CONCEPT SERIES</text><text x="214" y="26" font-size="8" text-anchor="end">04</text></g>
+<path d="M16 38H214M16 41H158" stroke="#d0dda8" stroke-width=".7"/>
+<g fill="none" stroke="#d0dda8" stroke-width="1.5"><ellipse cx="115" cy="187" rx="96" ry="37" transform="rotate(-28 115 187)"/><ellipse cx="115" cy="187" rx="97" ry="37" transform="rotate(37 115 187)"/><ellipse cx="115" cy="187" rx="80" ry="64" transform="rotate(81 115 187)"/><ellipse cx="115" cy="187" rx="63" ry="21" transform="rotate(-28 115 187)" stroke-dasharray="2 5"/></g>
+<circle cx="115" cy="187" r="36" fill="#d0dda8"/><circle cx="115" cy="187" r="26" fill="#243c33"/><circle cx="127" cy="179" r="11" fill="#d0dda8"/>
+<g fill="#d0dda8"><circle cx="188" cy="104" r="7"/><circle cx="48" cy="241" r="6"/><circle cx="151" cy="277" r="4"/><circle cx="89" cy="90" r="3"/><circle cx="49" cy="130" r="2"/><circle cx="190" cy="232" r="2"/><circle cx="32" cy="74" r="1.3"/><circle cx="203" cy="296" r="1.5"/></g>
+<g stroke="#d0dda8" stroke-width=".9"><path d="M43 85v14M36 92h14M183 265v14M176 272h14M189 158v10M184 163h10"/></g>
+<path d="M16 309h198m-198 8h198" stroke="#d0dda8" stroke-width=".65"/>
+<g fill="#d0dda8"><text x="13" y="391" font-family="Arial, sans-serif" font-size="59" font-weight="700" letter-spacing="-3">Orbit</text><text x="18" y="413" font-family="monospace" font-size="7" letter-spacing="1.1">IN THE SAME ORBIT.</text><text x="214" y="412" text-anchor="end" font-family="monospace" font-size="9">2024</text></g>
+<rect width="230" height="435" fill="url(#orbit-grain)"/>
+        </g>
+        <rect width="66.47" height="144" fill="url(#sleeve)" stroke="#4f373e" stroke-opacity=".36" stroke-width=".75"/>
+      </g>
+    </g>
+  </g>
+</svg>

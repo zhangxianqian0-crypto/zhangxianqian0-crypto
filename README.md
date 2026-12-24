@@ -7,7 +7,7 @@
 ## ⭐ 精选项目
 
 > 🌱 **最近在做 [budtalk](https://github.com/zhangxianqian0-crypto/budtalk)**　上周拍下的黄叶，今天好一点了吗？我把照片、问答和复查放进同一盆植物的档案里。  
-> [下载 Mac 版](https://github.com/zhangxianqian0-crypto/budtalk/releases/latest) · [读养花 AI 复盘](https://mp.weixin.qq.com/s/hLU-OjT9LWyDw41yAj8z6Q) · [查看全部仓库 →](https://github.com/zhangxianqian0-crypto?tab=repositories)
+> [看图解 · 琴叶榕的褐斑变大了吗？](https://github.com/zhangxianqian0-crypto/budtalk/blob/main/docs/WALKTHROUGH.md) · [下载 Mac 版](https://github.com/zhangxianqian0-crypto/budtalk/releases/latest) · [读养花 AI 复盘](https://mp.weixin.qq.com/s/hLU-OjT9LWyDw41yAj8z6Q) · [查看全部仓库 →](https://github.com/zhangxianqian0-crypto?tab=repositories)
 
 <table>
   <tr>
@@ -18,7 +18,7 @@
   </tr>
   <tr>
     <td><a href="https://github.com/zhangxianqian0-crypto/budtalk"><b>budtalk</b></a><br>植物养护助手</td>
-    <td>在 Mac 上给每盆植物单独建档，结合照片和养护记录继续提问，复拍时对照前后变化。支持本机使用，也能体验模拟传感器和浇水器。</td>
+    <td>在 Mac 上给每盆植物单独建档，结合照片和养护记录继续提问，复拍时对照前后变化。支持本机使用，也能体验模拟传感器和浇水器。<a href="https://github.com/zhangxianqian0-crypto/budtalk/blob/main/docs/AI.md">在线 AI 如何使用照片 ↗</a></td>
     <td><img src="https://img.shields.io/github/last-commit/zhangxianqian0-crypto/budtalk?style=flat-square&amp;label=%E6%9B%B4%E6%96%B0&amp;color=34765b" alt="最近更新"></td>
     <td align="center"><img src="https://img.shields.io/github/stars/zhangxianqian0-crypto/budtalk?style=flat-square&amp;label=%E2%98%85" alt="Star 数量"></td>
   </tr>
@@ -39,3 +39,8 @@
 [老板说两周上线一个知识库，我差点当场笑出声。](https://mp.weixin.qq.com/s/lmxcaNegpSPSHYLCnUaH_w)
 
 [国产大模型这么多，到底该用哪个？我替你测了一遍](https://mp.weixin.qq.com/s/iClFA6R6mg3nRchxSX5E4w)
+
+## 🧰 常用工具
+
+- **做原型**　用 Codex 把交互想法做成能试用的版本，用 Dify 串起 FRAME 的商品图生成流程。
+- **做植物助手**　用 Apple Vision 在 Mac 上比对植物照片，通过 AiHubMix 接入可选的看图问答。[查看 budtalk 的养护资料 →](https://github.com/zhangxianqian0-crypto/budtalk/blob/main/assets/care.json)

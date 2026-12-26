@@ -2,7 +2,7 @@
 
 从产品设计师走向 AI 产品经理。我正在探索，怎样让 AI 工具更好地服务日常创作。
 
-<a href="https://zhangxianqian0-crypto.github.io/zhangxianqian0-crypto/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/zhangxianqian0-crypto/zhangxianqian0-crypto/main/assets/inspiration-still.png"><img src="https://raw.githubusercontent.com/zhangxianqian0-crypto/zhangxianqian0-crypto/main/assets/inspiration.svg" width="100%" alt="打开灵感档案室 ↗ · 浏览我的作品、设计概念和文章"></picture></a>
+<a href="https://zhangxianqian0-crypto.github.io/zhangxianqian0-crypto/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/zhangxianqian0-crypto/zhangxianqian0-crypto/main/assets/inspiration-still.png?v=77e9bbc6"><img src="https://raw.githubusercontent.com/zhangxianqian0-crypto/zhangxianqian0-crypto/main/assets/inspiration.svg?v=77e9bbc6" width="100%" alt="打开灵感档案室 ↗ · 灵跃 AI、budtalk、氢研与 AI 产品开发工具包"></picture></a>
 
 ## ⭐ 精选项目
 
